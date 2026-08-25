@@ -1,0 +1,40 @@
+:root {
+    --wctc-blue: #004b87;
+    --wctc-blue-dark: #00345f;
+    --wctc-blue-rgb: 0, 75, 135;
+    --wctc-blue-dark-rgb: 0, 52, 95;
+    --bs-primary: var(--wctc-blue);
+    --bs-primary-rgb: var(--wctc-blue-rgb);
+    --bs-link-color: var(--wctc-blue);
+    --bs-link-color-rgb: var(--wctc-blue-rgb);
+    --bs-link-hover-color: var(--wctc-blue-dark);
+    --bs-link-hover-color-rgb: var(--wctc-blue-dark-rgb);
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--wctc-blue);
+    --bs-btn-border-color: var(--wctc-blue);
+    --bs-btn-hover-bg: var(--wctc-blue-dark);
+    --bs-btn-hover-border-color: var(--wctc-blue-dark);
+    --bs-btn-active-bg: var(--wctc-blue-dark);
+    --bs-btn-active-border-color: var(--wctc-blue-dark);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--wctc-blue);
+    --bs-btn-border-color: var(--wctc-blue);
+    --bs-btn-hover-bg: var(--wctc-blue);
+    --bs-btn-hover-border-color: var(--wctc-blue);
+    --bs-btn-active-bg: var(--wctc-blue-dark);
+    --bs-btn-active-border-color: var(--wctc-blue-dark);
+}
+
+.text-bg-primary {
+    background-color: rgba(var(--wctc-blue-rgb), 1) !important;
+}
+
+.accordion {
+    --bs-accordion-active-color: var(--wctc-blue-dark);
+    --bs-accordion-btn-focus-border-color: var(--wctc-blue);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(var(--wctc-blue-rgb), 0.25);
+}

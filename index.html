@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Week Terms</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+<!-- Compact utility navigation: desktop only -->
+<nav class="bg-primary d-none d-xl-block py-1"
+     data-bs-theme="dark"
+     aria-label="Utility navigation"
+>
+    <div class="container-fluid">
+        <ul class="nav justify-content-end align-items-center small">
+            <li class="nav-item">
+                <a class="nav-link text-white text-decoration-none px-2 py-1" href="https://mywctc.wctc.edu/">
+                    MyWCTC <span aria-hidden="true">↗</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white text-decoration-none px-2 py-1"
+                   href="https://www.wctc.edu/WCTC/Current-Students">
+                    Current Students
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-white text-decoration-none px-2 py-1"
+                   href="https://www.wctc.edu/WCTC/Alumni">Alumni</a>
+            </li>
+            <li class="nav-item ms-2">
+                <form class="input-group input-group-sm" role="search" data-bs-theme="light">
+                    <label class="visually-hidden" for="desktop-site-search">Search the WCTC website</label>
+                    <input
+                            class="form-control bg-white text-dark"
+                            id="desktop-site-search"
+                            name="search"
+                            type="search"
+                            placeholder="Search"
+                            size="16"
+                    >
+                    <button class="btn btn-outline-light" type="button" aria-label="Search">
+                        <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="16"
+                                height="16"
+                                fill="currentColor"
+                                viewBox="0 0 16 16"
+                                aria-hidden="true"
+                        >
+                            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.867-3.834zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+                        </svg>
+                    </button>
+                </form>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<header class="sticky-top">
+    <!-- Compact primary navigation -->
+    <nav class="navbar navbar-expand-xl bg-white border-bottom shadow-sm py-2"
+         aria-label="Main navigation"
+    >
+        <div class="container-fluid">
+            <a class="navbar-brand me-3 me-xl-4" href="https://www.wctc.edu/">
+                <img class="img-fluid"
+                     src="https://www.wctc.edu/Files/waukesha_logo.svg"
+                     alt="Waukesha County Technical College"
+                     width="205"
+                     height="44"
+                >
+            </a>
+
+            <button
+                    class="navbar-toggler border-0 shadow-none"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#main-navigation"
+                    aria-controls="main-navigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="main-navigation">
+                <ul class="navbar-nav nav-pills flex-grow-1 justify-content-xl-end align-items-stretch align-items-xl-center gap-xl-1 pt-3 pt-xl-0">
+                    <li class="nav-item">
+                        <a class="nav-link active rounded-0 w-100 px-3 fw-semibold text-nowrap bg-primary text-white"
+                           aria-current="page"
+                           href="https://www.wctc.edu/WCTC/Academics"
+                        >Academics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link rounded-0 w-100 px-3 fw-semibold text-nowrap"
+                           href="https://www.wctc.edu/WCTC/Admissions">Admissions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link rounded-0 w-100 px-3 fw-semibold text-nowrap"
+                           href="https://www.wctc.edu/WCTC/Campus-Life">Campus Life</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link rounded-0 w-100 px-3 fw-semibold text-nowrap"
+                           href="https://www.wctc.edu/WCTC/Community">Community</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link rounded-0 w-100 px-3 fw-semibold text-nowrap"
+                           href="https://www.wctc.edu/WCTC/About-WCTC">About</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center col-12 col-xl-auto ms-xl-3 py-3 py-xl-0">
+                    <a class="btn btn-warning rounded-pill w-100 px-4 fw-bold"
+                       href="https://go.wctc.edu/portal/admissions">Apply</a>
+                </div>
+
+                <div class="d-xl-none border-top pt-3 pb-2">
+                    <form class="input-group input-group-sm mb-3" role="search">
+                        <label class="visually-hidden" for="mobile-site-search">Search the WCTC website</label>
+                        <input
+                                class="form-control"
+                                id="mobile-site-search"
+                                name="search"
+                                type="search"
+                                placeholder="Search"
+                        >
+                        <button class="btn btn-outline-primary" type="button" aria-label="Search">
+                            <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="16"
+                                    height="16"
+                                    fill="currentColor"
+                                    viewBox="0 0 16 16"
+                                    aria-hidden="true"
+                            >
+                                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.867-3.834zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+                            </svg>
+                        </button>
+                    </form>
+
+                    <div class="d-flex flex-wrap gap-3 small">
+                        <a href="https://mywctc.wctc.edu/">MyWCTC</a>
+                        <a href="https://www.wctc.edu/WCTC/Current-Students">Current Students</a>
+                        <a href="https://www.wctc.edu/WCTC/Alumni">Alumni</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <!-- At 1440px wide, 36.46vw produces the reference height of 525px.
+     The minimum preserves a usable mobile hero, and the maximum prevents
+     the image from becoming taller on extra-wide screens. -->
+    <section class="position-relative overflow-hidden d-flex align-items-center"
+             style="min-height: clamp(22rem, 36.46vw, 32.8125rem);">
+        <img class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
+             src="https://www.wctc.edu/Files/Images/student-studying-at-computer-h.jpg"
+             alt="Student working on a laptop"
+        >
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-primary opacity-50"
+             aria-hidden="true"
+        ></div>
+
+        <div class="container position-relative z-1 text-white">
+            <h1 class="display-1 fw-bold mb-0">8-Week Terms</h1>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <nav class="bg-light border-bottom"
+         aria-label="Breadcrumb"
+    >
+        <div class="container py-3">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="https://www.wctc.edu/">Waukesha County Technical College</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="https://www.wctc.edu/WCTC/Academics">Academics</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="https://www.wctc.edu/WCTC/Academics/Continuing-Education">Continuing Education &amp;
+                        Training Courses</a>
+                </li>
+                <li class="breadcrumb-item active"
+                    aria-current="page"
+                >8-Week Terms
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- Year-round learning introduction -->
+    <section id="overview" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9 text-center">
+                    <h2 class="display-5 fw-bold">Year-Round Learning</h2>
+
+                    <p class="lead mb-0">
+                        Our year-round calendar is designed with your busy life
+                        in mind. Most WCTC classes are offered in convenient
+                        8-week terms, meaning you can complete more credits each
+                        semester, earn your degree faster and start your career
+                        sooner. We encourage our students to take a course load
+                        that works for them, whether that is full-time,
+                        part-time or just one class at a time.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How 8-week terms work -->
+    <section id="how-it-works" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4">How 8-Week Terms Work</h2>
+
+            <p>
+                An 8-week course is an accelerated equivalent to traditional
+                16-week courses. This format allows you to focus on fewer classes
+                at a time while earning the same number of total credits over a
+                traditional college semester.
+            </p>
+
+            <ul class="mb-5">
+                <li class="mb-2">
+                    Spend the same number of hours engaging with instructors and
+                    classmates, but in fewer weeks.
+                </li>
+
+                <li class="mb-2">
+                    Courses may be offered in person, online or hybrid.
+                    <a href="https://www.wctc.edu/WCTC/Academics/Continuing-Education/Course-Search#Formats">Learn more
+                        about class formats.</a>
+                </li>
+
+                <li>
+                    Some programs may include shorter or longer courses. Review
+                    your <a href="https://catalog.wctc.edu/archivedcatalogs/">academic plan</a> for program details.
+                </li>
+            </ul>
+
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-8">
+                    <img
+                            class="img-fluid w-100"
+                            src="https://www.wctc.edu/Files/Images/8-week-graphic.jpg"
+                            alt="Fall and spring semesters divided into two 8-week terms, with one summer term"
+                    >
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 bg-body-tertiary">
+                        <div class="card-body d-flex flex-column justify-content-center p-4">
+                            <p class="card-text fs-5">
+                                8-week terms are offered year-round. Classes start
+                                in <strong>January</strong>,
+                                <strong>March</strong>,
+                                <strong>June</strong>,
+                                <strong>August</strong> and
+                                <strong>October</strong>.
+                            </p>
+
+                            <a class="btn btn-primary mt-3"
+                               href="https://www.wctc.edu/WCTC/Academics/Academic-Calendar"
+                            >View Academic Calendar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Helpful resources -->
+    <section id="resources" class="py-5 border-top">
+        <div class="container">
+            <h2 class="fw-bold mb-4">Helpful Resources</h2>
+
+            <div class="list-group list-group-horizontal-lg">
+                <a
+                        class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3 fw-semibold"
+                        href="#faq"
+                >
+                    <span
+                            class="bg-primary text-white rounded-circle px-2 py-1"
+                            aria-hidden="true"
+                    >
+                        ✓
+                    </span>
+                    Frequently Asked Questions
+                </a>
+
+                <a
+                        class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3 fw-semibold"
+                        href="https://www.wctc.edu/WCTC/Academics/Academic-Calendar"
+                >
+                    <span
+                            class="bg-primary text-white rounded-circle px-2 py-1"
+                            aria-hidden="true"
+                    >
+                        ✓
+                    </span>
+                    Academic Calendar
+                </a>
+
+                <a
+                        class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3 fw-semibold"
+                        href="https://www.wctc.edu/WCTC/Academics/Continuing-Education/Course-Search#Formats"
+                >
+                    <span
+                            class="bg-primary text-white rounded-circle px-2 py-1"
+                            aria-hidden="true"
+                    >
+                        ✓
+                    </span>
+                    Class Formats
+                </a>
+
+                <a
+                        class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3 fw-semibold"
+                        href="https://www.wctc.edu/WCTC/Academics/Continuing-Education/Course-Search"
+                >
+                    <span
+                            class="bg-primary text-white rounded-circle px-2 py-1"
+                            aria-hidden="true"
+                    >
+                        ✓
+                    </span>
+                    Course Search
+                </a>
+
+                <a
+                        class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3 fw-semibold"
+                        href="https://www.wctc.edu/WCTC/Academics/Academic-Resources/Academic-Support"
+                >
+                    <span
+                            class="bg-primary text-white rounded-circle px-2 py-1"
+                            aria-hidden="true"
+                    >
+                        ✓
+                    </span>
+                    Academic Support
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Upcoming dates -->
+    <section id="dates" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Upcoming Dates</h2>
+
+            <div class="row row-cols-1 row-cols-lg-2 g-4">
+                <!-- Spring courses -->
+                <div class="col">
+                    <article class="card h-100 overflow-hidden shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img
+                                        class="w-100 h-100 object-fit-cover"
+                                        src="https://www.wctc.edu/Files/Images/Calendar/spring.jpg?MediumSquare"
+                                        alt="Blue floral pattern"
+                                >
+                            </div>
+
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="https://www.wctc.edu/WCTC-Calendar/Spring-2027-courses-available-online.htm?Occurrence=2026-08-24T12:00:00">
+                                            Spring 2027 courses available online
+                                        </a>
+                                    </h3>
+
+                                    <p class="card-text">
+                                        Spring 2027 courses become viewable
+                                        online.
+                                    </p>
+
+                                    <p class="card-text mb-2">
+                                        <strong>Date:</strong>
+                                        Monday, August 24, 2026
+                                    </p>
+
+                                    <span class="badge text-bg-primary">
+                                        All Day
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Labor Day -->
+                <div class="col">
+                    <article class="card h-100 overflow-hidden shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img
+                                        class="w-100 h-100 object-fit-cover"
+                                        src="https://www.wctc.edu/Files/Images/events-default.jpg?MediumSquare"
+                                        alt="WCTC campus logo over the campus fountain"
+                                >
+                            </div>
+
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="https://www.wctc.edu/WCTC-Calendar/Labor-Day-Holiday1.htm?Occurrence=2026-09-07T00:00:00">Labor
+                                            Day Holiday</a>
+                                    </h3>
+
+                                    <p class="card-text">
+                                        WCTC campuses are closed in observance
+                                        of Labor Day.
+                                    </p>
+
+                                    <p class="card-text mb-2">
+                                        <strong>Date:</strong>
+                                        Monday, September 7, 2026
+                                    </p>
+
+                                    <span class="badge text-bg-primary">
+                                        All Day
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Withdrawal deadline -->
+                <div class="col">
+                    <article class="card h-100 overflow-hidden shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img
+                                        class="w-100 h-100 object-fit-cover"
+                                        src="https://www.wctc.edu/Files/Images/Calendar/term-start-calendar.jpg?MediumSquare"
+                                        alt="Calendar with a highlighted date"
+                                >
+                            </div>
+
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="https://www.wctc.edu/WCTC-Calendar/Last-day-to-withdraw-from-Fall-Term-1-courses1.htm?Occurrence=2026-09-25T00:00:00">
+                                            Last day to withdraw from Fall
+                                            Term 1 courses
+                                        </a>
+                                    </h3>
+
+                                    <p class="card-text">
+                                        The last day to withdraw from Fall
+                                        Term 1.
+                                    </p>
+
+                                    <p class="card-text mb-2">
+                                        <strong>Date:</strong>
+                                        Friday, September 25, 2026
+                                    </p>
+
+                                    <span class="badge text-bg-primary">
+                                        All Day
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- End of Fall Term 1 -->
+                <div class="col">
+                    <article class="card h-100 overflow-hidden shadow-sm">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img
+                                        class="w-100 h-100 object-fit-cover"
+                                        src="https://www.wctc.edu/Files/Images/Calendar/term-end-calendar.jpg?MediumSquare"
+                                        alt="Calendar marking the end of a term"
+                                >
+                            </div>
+
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">
+                                        <a href="https://www.wctc.edu/WCTC-Calendar/Last-day-of-Fall-Term-11.htm?Occurrence=2026-10-11T00:00:00">
+                                            Last day of Fall Term 1
+                                        </a>
+                                    </h3>
+
+                                    <p class="card-text">
+                                        The last day of Fall Term 1.
+                                    </p>
+
+                                    <p class="card-text mb-2">
+                                        <strong>Date:</strong>
+                                        Sunday, October 11, 2026
+                                    </p>
+
+                                    <span class="badge text-bg-primary">
+                                        All Day
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="text-end mt-4">
+                <a
+                        class="btn btn-outline-primary"
+                        href="https://www.wctc.edu/WCTC/Academics/Academic-Calendar"
+                >
+                    View Academic Calendar
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Frequently asked questions -->
+    <section id="faq" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold mb-4">Frequently Asked Questions</h2>
+
+            <div class="accordion" id="faq-accordion">
+                <!-- Financial aid -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq-financial-aid"
+                                aria-expanded="false"
+                                aria-controls="faq-financial-aid"
+                        >
+                            How does this affect my financial aid?
+                        </button>
+                    </h3>
+
+                    <div
+                            class="accordion-collapse collapse"
+                            id="faq-financial-aid"
+                            data-bs-parent="#faq-accordion"
+                    >
+                        <div class="accordion-body">
+                            Financial aid will continue to be awarded based on
+                            how many credits you take each semester. To remain
+                            eligible for financial aid, program students should
+                            register for both 8-week terms in a semester at the
+                            same time. For example, registering for both Fall 1
+                            and Fall 2 can provide the equivalent of a full-time
+                            credit load.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course registration -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq-registration"
+                                aria-expanded="false"
+                                aria-controls="faq-registration"
+                        >
+                            How does this affect course registration?
+                        </button>
+                    </h3>
+
+                    <div
+                            class="accordion-collapse collapse"
+                            id="faq-registration"
+                            data-bs-parent="#faq-accordion"
+                    >
+                        <div class="accordion-body">
+                            <p>
+                                During the fall and spring semesters, register
+                                for both 8-week terms, such as Fall 1 and Fall 2,
+                                at the same time. This helps keep you on track
+                                with the most efficient course sequence for your
+                                program.
+                            </p>
+
+                            <p class="mb-0">
+                                Registering for both terms together also helps
+                                ensure that you have the correct credit load for
+                                financial-aid eligibility.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Textbooks -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq-textbooks"
+                                aria-expanded="false"
+                                aria-controls="faq-textbooks"
+                        >
+                            When should I buy textbooks and other materials?
+                        </button>
+                    </h3>
+
+                    <div
+                            class="accordion-collapse collapse"
+                            id="faq-textbooks"
+                            data-bs-parent="#faq-accordion"
+                    >
+                        <div class="accordion-body">
+                            Financial aid is only available in the Bookstore
+                            during August, January and June. Purchase your books
+                            and other required materials for
+                            <strong>
+                                both 8-week terms at the beginning of each
+                                semester
+                            </strong>.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Class time -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq-class-time"
+                                aria-expanded="false"
+                                aria-controls="faq-class-time"
+                        >
+                            Will I spend the same amount of time in class?
+                        </button>
+                    </h3>
+
+                    <div
+                            class="accordion-collapse collapse"
+                            id="faq-class-time"
+                            data-bs-parent="#faq-accordion"
+                    >
+                        <div class="accordion-body">
+                            You can expect the total class time to be the same
+                            in an 8-week course as in a traditional 16-week
+                            course. This may include more online work or longer
+                            individual class meetings.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workload -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button
+                                class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq-workload"
+                                aria-expanded="false"
+                                aria-controls="faq-workload"
+                        >
+                            Is class workload affected by the 8-week format?
+                        </button>
+                    </h3>
+
+                    <div
+                            class="accordion-collapse collapse"
+                            id="faq-workload"
+                            data-bs-parent="#faq-accordion"
+                    >
+                        <div class="accordion-body">
+                            Instructors have redesigned course assignments and
+                            assessments so you can learn the same material
+                            efficiently with a reasonable amount of take-home
+                            work. Full-time students may find the workload more
+                            manageable because they have fewer courses to
+                            concentrate on at one time.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Tips for success -->
+    <section id="success-tips" class="py-5 bg-body-tertiary">
+        <div class="container">
+            <h2 class="fw-bold mb-3">
+                Tips for Success in 8-Week Courses
+            </h2>
+
+            <p class="mb-5">
+                We understand that 8-week terms may be different from what
+                you've experienced in the past. Here are some tips to help you
+                succeed:
+            </p>
+
+            <div class="row g-4 g-lg-5">
+                <!-- Preparation tips -->
+                <div class="col-lg-6">
+                    <h3 class="h4 fw-bold mb-3">
+                        Preparation and Study Habits
+                    </h3>
+
+                    <ul>
+                        <li class="mb-2">
+                            Check your email and Canvas regularly.
+                        </li>
+
+                        <li class="mb-2">
+                            Purchase any required supplies and materials by the
+                            first week of class.
+                        </li>
+
+                        <li class="mb-2">
+                            Log into Canvas one to two days before your first
+                            scheduled class meeting to review the course
+                            syllabus and expectations.
+                        </li>
+
+                        <li class="mb-2">
+                            Pay attention to assignments that may have specific
+                            due dates throughout the week, such as discussion
+                            boards.
+                        </li>
+
+                        <li class="mb-2">
+                            Plan your daily and weekly tasks and allocate enough
+                            time for studying, reviewing and completing
+                            assignments.
+                        </li>
+
+                        <li>
+                            Connect with your instructor if there's content you
+                            don't understand. Seek out peer support or tutoring
+                            if needed.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Communication and scheduling tips -->
+                <div class="col-lg-6">
+                    <h3 class="h4 fw-bold mb-3">
+                        Communication and Relationships
+                    </h3>
+
+                    <ul class="mb-4">
+                        <li class="mb-2">
+                            Ask questions early about major assignments. Don't
+                            wait until the last minute.
+                        </li>
+
+                        <li class="mb-2">
+                            Work to build relationships with students and the
+                            instructor early in the class.
+                        </li>
+
+                        <li>
+                            Take care of your well-being, and take breaks when
+                            you need them.
+                        </li>
+                    </ul>
+
+                    <h3 class="h4 fw-bold mb-3">Scheduling</h3>
+
+                    <ul>
+                        <li>
+                            Follow the academic plan outlined for your program;
+                            don't exceed the recommended number of courses or
+                            credits in an 8-week term.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Site footer -->
+<footer class="bg-primary text-white">
+    <div class="container py-5">
+        <div class="row g-4 g-lg-5 align-items-center">
+            <!-- College information -->
+            <div class="col-lg-4">
+                <img
+                        class="img-fluid mb-4"
+                        src="https://www.wctc.edu/Files/waukesha_logo2.svg"
+                        alt="Waukesha County Technical College"
+                        width="280"
+                >
+
+                <address class="mb-0">
+                    <p>
+                        <a
+                                class="link-light"
+                                href="tel:+12626915566"
+                        >
+                            262.691.5566
+                        </a>
+                        <br>
+                        Wisconsin Relay System: 711
+                    </p>
+
+                    <p class="mb-0">
+                        <a
+                                class="link-light"
+                                href="https://www.wctc.edu/WCTC/Admissions/Visit-WCTC/Campus-Maps"
+                        >
+                            800 Main Street<br>
+                            Pewaukee, WI 53072
+                        </a>
+                    </p>
+                </address>
+            </div>
+
+            <!-- College links -->
+            <div class="col-lg-4">
+                <div class="d-grid gap-3">
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.wctc.edu/WCTC/Contact-Us"
+                    >
+                        Contact Us
+                    </a>
+
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.wctc.edu/WCTC/About-WCTC/WCTC-Foundation"
+                    >
+                        WCTC Foundation
+                    </a>
+
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.wctc.edu/WCTC/OffNav/WCTC-Jobs"
+                    >
+                        WCTC Careers
+                    </a>
+
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.wctc.edu/WCTC/About-WCTC/Leadership/District-Board"
+                    >
+                        District Board
+                    </a>
+                </div>
+            </div>
+
+            <!-- Social and partner links -->
+            <div class="col-lg-4 text-lg-center">
+                <nav
+                        class="d-flex flex-wrap justify-content-lg-center gap-2 mb-4"
+                        aria-label="Social media"
+                >
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.facebook.com/wctcfb/"
+                    >
+                        Facebook
+                    </a>
+
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.instagram.com/wctcedu/"
+                    >
+                        Instagram
+                    </a>
+
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.youtube.com/user/waukeshacountytech"
+                    >
+                        YouTube
+                    </a>
+
+                    <a
+                            class="btn btn-outline-light"
+                            href="https://www.linkedin.com/school/waukesha-county-technical-college/"
+                    >
+                        LinkedIn
+                    </a>
+                </nav>
+
+                <div
+                        class="d-flex flex-wrap justify-content-lg-center align-items-center gap-4"
+                >
+                    <img
+                            class="img-fluid"
+                            src="https://www.wctc.edu/Files/Home-Template/wtcs-member-logo.png?Small"
+                            alt="Wisconsin Technical College System"
+                            width="180"
+                    >
+
+                    <img
+                            class="img-fluid"
+                            src="https://www.wctc.edu/Files/Home-Template/hlc-logo.png"
+                            alt="Higher Learning Commission"
+                            width="150"
+                    >
+                </div>
+            </div>
+        </div>
+
+        <!-- Legal navigation -->
+        <nav
+                class="d-flex flex-wrap gap-4 mt-5 pt-4 border-top"
+                aria-label="Legal navigation"
+        >
+            <a
+                    class="link-light"
+                    href="https://www.wctc.edu/WCTC/OffNav/Legal"
+            >
+                Legal/Privacy Policy
+            </a>
+
+            <a
+                    class="link-light"
+                    href="https://www.wctc.edu/WCTC/Site-Map"
+            >
+                Site Map
+            </a>
+
+            <a class="link-light" href="#">
+                Consent Preferences
+            </a>
+
+            <a
+                    class="link-light"
+                    href="https://www.wctc.edu/WCTC/Campus-Life/College-Safety-and-Security/Report-Discrimination-Harassment-Retaliation-and-Sexual-Misconduct"
+            >
+                Report Misconduct
+            </a>
+        </nav>
+    </div>
+
+    <!-- Copyright -->
+    <div class="bg-white text-dark">
+        <div class="container py-3">
+            <p class="mb-0">
+                &copy; 2026 Waukesha County Technical College
+            </p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
